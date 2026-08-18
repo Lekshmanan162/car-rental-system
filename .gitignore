@@ -1,0 +1,38 @@
+# =========================
+# Django / Python
+# =========================
+
+car_rental_backend/backend/env/
+car_rental_backend/backend/venv/
+car_rental_backend/backend/.venv/
+
+car_rental_backend/backend/__pycache__/
+car_rental_backend/backend/*/__pycache__/
+car_rental_backend/backend/*.pyc
+car_rental_backend/backend/db.sqlite3
+
+# Django environment files
+car_rental_backend/backend/.env
+
+# Generated media/static files
+car_rental_backend/backend/staticfiles/
+
+# =========================
+# React
+# =========================
+
+car_rental_frontend/frontend/node_modules/
+car_rental_frontend/frontend/.env
+car_rental_frontend/frontend/build/
+car_rental_frontend/frontend/dist/
+
+# =========================
+# General
+# =========================
+
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

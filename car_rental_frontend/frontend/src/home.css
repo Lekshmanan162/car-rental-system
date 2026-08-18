@@ -1,0 +1,21 @@
+.card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card img {
+    border-radius: 15px 15px 0 0;
+}
+
+.btn {
+    border-radius: 30px;
+}
+
+section {
+    overflow: hidden;
+}
